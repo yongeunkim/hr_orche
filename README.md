@@ -17,7 +17,7 @@
 
 ## 설치
 ```
-/plugin marketplace add <GitHub 아이디>/hr-plugin
+/plugin marketplace add yongeunkim/hr_orche
 /plugin install hr-plugin@hr-team
 ```
 업데이트: `/plugin update hr-plugin@hr-team`
