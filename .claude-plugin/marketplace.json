@@ -7,7 +7,8 @@
     {
       "name": "hr-plugin",
       "source": "./",
-      "description": "HR 퇴직 위험 분석(/hr-risk)과 대시보드(/make_dashboard) 플러그인"
+      "description": "HR 퇴직 위험 분석(/hr-risk)과 대시보드(/make_dashboard), 월간 보고(/monthly-report)와 서브에이전트 3개(hr-analyst·dashboard-builder·hr-reviewer)",
+      "version": "0.2.0"
     }
   ],
   "metadata": {

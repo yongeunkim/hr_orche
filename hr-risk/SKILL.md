@@ -18,6 +18,7 @@ HR 담당자가 매월 초 인사 데이터 엑셀을 넣으면, **기준일 이
 ```bash
 python3 hr-risk/scripts/hr_risk.py --input "<원본.xlsx>" --out-dir "<결과 폴더>" [--json "<01_analyst.json 경로>"]
 ```
+- 실행은 위 명령 **한 줄**로 한다(`cd`·변수 대입·`&&`·`\` 줄바꿈 없이, 경로는 절대 경로). 권한 허용 목록이 있는 환경에서 모양이 다른 명령은 거부되기 때문이다.
 - `--out-dir` 를 정해 주지 않았으면 작업 폴더 아래 `output/` 을 쓴다.
 - 플러그인으로 설치되어 실행 중이라면 스크립트 경로는 `${CLAUDE_PLUGIN_ROOT}/hr-risk/scripts/hr_risk.py` 다.
 - 필요 패키지: `pandas`, `openpyxl`. 없으면 설치해도 되는지 묻고 설치한다.

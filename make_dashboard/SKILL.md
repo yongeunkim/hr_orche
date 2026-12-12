@@ -19,10 +19,9 @@ description: hr-risk 가 만든 퇴직위험_결과_YYYYMM.xlsx 를 브라우저
 
 ## 실행
 ```bash
-python3 make_dashboard/scripts/make_dashboard.py --result "<결과.xlsx>" \
-  [--source "<원본.xlsx>"] [--keymap "<내부용_키매핑.csv>"] [--out-dir "<폴더>"] \
-  [--analyst-json "<01_analyst.json>"] [--json "<02_dashboard.json>"]
+python3 make_dashboard/scripts/make_dashboard.py --result "<결과.xlsx>" [--source "<원본.xlsx>"] [--keymap "<내부용_키매핑.csv>"] [--out-dir "<폴더>"] [--analyst-json "<01_analyst.json>"] [--json "<02_dashboard.json>"]
 ```
+- 실행은 위 명령 **한 줄**로 한다(`cd`·변수 대입·`&&`·`\` 줄바꿈 없이, 경로는 절대 경로). 권한 허용 목록이 있는 환경에서 모양이 다른 명령은 거부되기 때문이다.
 - `--out-dir` 기본값은 결과 엑셀과 같은 폴더다.
 - 플러그인으로 설치되어 실행 중이라면 스크립트 경로는 `${CLAUDE_PLUGIN_ROOT}/make_dashboard/scripts/make_dashboard.py` 다.
 
